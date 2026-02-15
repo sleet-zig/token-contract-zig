@@ -1,2 +1,3 @@
 /.zig-cache
 *.wasm
+.DS_Store
